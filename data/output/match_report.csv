@@ -1,0 +1,347 @@
+rank,list_title,year,status,matched_title,matched_year,wiki_page
+1,The Shawshank Redemption,1994,exact,The Shawshank Redemption,1994,https://en.wikipedia.org/wiki/The_Shawshank_Redemption
+2,The Green Mile,1999,exact,The Green Mile,1999,https://en.wikipedia.org/wiki/The_Green_Mile_(film)
+3,12 Angry Men,1957,exact,12 Angry Men,1957,https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)
+4,The Godfather,1972,exact,The Godfather,1972,https://en.wikipedia.org/wiki/The_Godfather
+5,Forrest Gump,1994,exact,Forrest Gump,1994,https://en.wikipedia.org/wiki/Forrest_Gump
+6,One Flew Over the Cuckoo's Nest,1975,exact,One Flew Over the Cuckoo's Nest,1975,https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)
+7,The Godfather Part II,1974,exact,The Godfather Part II,1974,https://en.wikipedia.org/wiki/The_Godfather_Part_II
+8,The Lord of the Rings: The Return of the King,2003,exact,The Lord of the Rings: The Return of the King,2003,https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King
+9,Schindler's List,1993,exact,Schindler's List,1993,https://en.wikipedia.org/wiki/Schindler%27s_List
+10,Pulp Fiction,1994,exact,Pulp Fiction,1994,https://en.wikipedia.org/wiki/Pulp_Fiction
+11,The Lord of the Rings: The Two Towers,2002,exact,The Lord of the Rings: The Two Towers,2002,https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers
+12,Seven,1995,exact,Seven,1995,https://en.wikipedia.org/wiki/Seven_(1995_film)
+13,Fight Club,1999,exact,Fight Club,1999,https://en.wikipedia.org/wiki/Fight_Club
+14,Goodfellas,1990,exact,Goodfellas,1990,https://en.wikipedia.org/wiki/Goodfellas
+15,The Pianist,2002,exact,The Pianist,2002,https://en.wikipedia.org/wiki/The_Pianist_(2002_film)
+16,The Silence of the Lambs,1991,exact,The Silence of the Lambs,1991,https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)
+17,The Lion King,1994,exact,The Lion King,1994,https://en.wikipedia.org/wiki/The_Lion_King
+18,A Beautiful Mind,2001,exact,A Beautiful Mind,2001,https://en.wikipedia.org/wiki/A_Beautiful_Mind_(film)
+19,Inception,2010,exact,Inception,2010,https://en.wikipedia.org/wiki/Inception
+20,Django Unchained,2012,exact,Django Unchained,2012,https://en.wikipedia.org/wiki/Django_Unchained
+21,Gran Torino,2008,exact,Gran Torino,2008,https://en.wikipedia.org/wiki/Gran_Torino_(film)
+22,Scarface,1983,exact,Scarface,1983,https://en.wikipedia.org/wiki/Scarface_(1983_film)
+23,Shutter Island,2010,exact,Shutter Island,2010,https://en.wikipedia.org/wiki/Shutter_Island_(film)
+24,Coco,2017,exact,Coco,2017,https://en.wikipedia.org/wiki/Coco_(2017_film)
+25,Gladiator,2000,exact,Gladiator,2000,https://en.wikipedia.org/wiki/Gladiator_(2000_film)
+26,American History X,1998,exact,American History X,1998,https://en.wikipedia.org/wiki/American_History_X
+27,Saving Private Ryan,1998,exact,Saving Private Ryan,1998,https://en.wikipedia.org/wiki/Saving_Private_Ryan
+28,Good Will Hunting,1997,exact,Good Will Hunting,1997,https://en.wikipedia.org/wiki/Good_Will_Hunting
+29,Braveheart,1995,exact,Braveheart,1995,https://en.wikipedia.org/wiki/Braveheart
+30,Apocalypse Now,1979,exact,Apocalypse Now,1979,https://en.wikipedia.org/wiki/Apocalypse_Now
+31,Whiplash,2014,exact,Whiplash,2014,https://en.wikipedia.org/wiki/Whiplash_(2014_film)
+32,Scent of a Woman,1992,exact,Scent of a Woman,1992,https://en.wikipedia.org/wiki/Scent_of_a_Woman_(1992_film)
+33,The Empire Strikes Back,1980,exact,The Empire Strikes Back,1980,https://en.wikipedia.org/wiki/The_Empire_Strikes_Back
+34,The Prestige,2006,exact,The Prestige,2006,https://en.wikipedia.org/wiki/The_Prestige_(film)
+35,The Boy in the Striped Pyjamas,2008,exact,The Boy in the Striped Pyjamas,2008,https://en.wikipedia.org/wiki/The_Boy_in_the_Striped_Pyjamas_(film)
+36,Hacksaw Ridge,2016,exact,Hacksaw Ridge,2016,https://en.wikipedia.org/wiki/Hacksaw_Ridge
+37,The Lord of the Rings: The Fellowship of the Ring,2001,exact,The Lord of the Rings: The Fellowship of the Ring,2001,https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring
+38,Return of the Jedi,1983,exact,Return of the Jedi,1983,https://en.wikipedia.org/wiki/Return_of_the_Jedi
+39,Once Upon a Time in America,1984,exact,Once Upon a Time in America,1984,https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_America
+40,Heat,1995,exact,Heat,1995,https://en.wikipedia.org/wiki/Heat_(1995_film)
+41,Amadeus,1984,exact,Amadeus,1984,https://en.wikipedia.org/wiki/Amadeus_(film)
+42,The Help,2011,exact,The Help,2011,https://en.wikipedia.org/wiki/The_Help_(film)
+43,Casino,1995,exact,Casino,1995,https://en.wikipedia.org/wiki/Casino_(film)
+44,Inglourious Basterds,2009,exact,Inglourious Basterds,2009,https://en.wikipedia.org/wiki/Inglourious_Basterds
+45,The Dark Knight,2008,exact,The Dark Knight,2008,https://en.wikipedia.org/wiki/The_Dark_Knight_(film)
+46,Spirited Away,2001,exact,Spirited Away,2001,https://en.wikipedia.org/wiki/Spirited_Away
+47,The Pursuit of Happyness,2006,exact,The Pursuit of Happyness,2006,https://en.wikipedia.org/wiki/The_Pursuit_of_Happyness
+48,Interstellar,2014,exact,Interstellar,2014,https://en.wikipedia.org/wiki/Interstellar_(film)
+49,Platoon,1986,exact,Platoon,1986,https://en.wikipedia.org/wiki/Platoon_(film)
+50,The Departed,2006,exact,The Departed,2006,https://en.wikipedia.org/wiki/The_Departed
+51,The Notebook,2004,exact,The Notebook,2004,https://en.wikipedia.org/wiki/The_Notebook_(2004_film)
+52,Awakenings,1990,exact,Awakenings,1990,https://en.wikipedia.org/wiki/Awakenings
+53,Psycho,1960,exact,Psycho,1960,https://en.wikipedia.org/wiki/Psycho_(1960_film)
+54,The Deer Hunter,1978,exact,The Deer Hunter,1978,https://en.wikipedia.org/wiki/The_Deer_Hunter
+55,Seven Pounds,2008,exact,Seven Pounds,2008,https://en.wikipedia.org/wiki/Seven_Pounds
+56,Snatch,2000,exact,Snatch,2000,https://en.wikipedia.org/wiki/Snatch_(film)
+57,The Devil's Advocate,1997,exact,The Devil's Advocate,1997,https://en.wikipedia.org/wiki/The_Devil%27s_Advocate_(1997_film)
+58,Rain Man,1988,exact,Rain Man,1988,https://en.wikipedia.org/wiki/Rain_Man
+59,Full Metal Jacket,1987,exact,Full Metal Jacket,1987,https://en.wikipedia.org/wiki/Full_Metal_Jacket
+60,Monty Python and the Holy Grail,1975,exact,Monty Python and the Holy Grail,1975,https://en.wikipedia.org/wiki/Monty_Python_and_the_Holy_Grail
+61,Zootopia,2016,exact,Zootopia,2016,https://en.wikipedia.org/wiki/Zootopia
+62,Reservoir Dogs,1992,exact,Reservoir Dogs,1992,https://en.wikipedia.org/wiki/Reservoir_Dogs
+63,Star Wars,1977,exact,Star Wars Episode IV: A New Hope,1977,https://en.wikipedia.org/wiki/Star_Wars_Episode_IV:_A_New_Hope
+64,Prisoners,2013,exact,Prisoners,2013,https://en.wikipedia.org/wiki/Prisoners_(2013_film)
+65,The Godfather Part III,1990,exact,The Godfather Part III,1990,https://en.wikipedia.org/wiki/The_Godfather_Part_III
+66,"Three Billboards Outside Ebbing, Missouri",2017,exact,"Three Billboards Outside Ebbing, Missouri",2017,"https://en.wikipedia.org/wiki/Three_Billboards_Outside_Ebbing,_Missouri"
+67,A Clockwork Orange,1971,exact,A Clockwork Orange,1971,https://en.wikipedia.org/wiki/A_Clockwork_Orange_(film)
+68,How to Train Your Dragon,2010,exact,How to Train Your Dragon,2010,https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)
+69,The Sting,1973,exact,The Sting,1973,https://en.wikipedia.org/wiki/The_Sting
+70,Seven Samurai,1954,exact,Seven Samurai,1954,https://en.wikipedia.org/wiki/Seven_Samurai
+71,Catch Me If You Can,2002,exact,Catch Me If You Can,2002,https://en.wikipedia.org/wiki/Catch_Me_If_You_Can
+72,Shrek,2001,exact,Shrek,2001,https://en.wikipedia.org/wiki/Shrek
+73,Requiem for a Dream,2000,exact,Requiem for a Dream,2000,https://en.wikipedia.org/wiki/Requiem_for_a_Dream
+74,Alien,1979,exact,Alien,1979,https://en.wikipedia.org/wiki/Alien_(film)
+75,Princess Mononoke,1997,exact,Princess Mononoke,1997,https://en.wikipedia.org/wiki/Princess_Mononoke
+76,Enemy at the Gates,2001,exact,Enemy at the Gates,2001,https://en.wikipedia.org/wiki/Enemy_at_the_Gates
+77,Howl's Moving Castle,2004,exact,Howl's Moving Castle,2004,https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)
+78,Monty Python's Life of Brian,1979,exact,Monty Python's Life of Brian,1979,https://en.wikipedia.org/wiki/Monty_Python%27s_Life_of_Brian
+79,Philadelphia,1993,exact,Philadelphia,1993,https://en.wikipedia.org/wiki/Philadelphia_(film)
+80,Carlito's Way,1993,exact,Carlito's Way,1993,https://en.wikipedia.org/wiki/Carlito%27s_Way
+81,The Sixth Sense,1999,exact,The Sixth Sense,1999,https://en.wikipedia.org/wiki/The_Sixth_Sense
+82,"Girl, Interrupted",1999,exact,"Girl, Interrupted",1999,"https://en.wikipedia.org/wiki/Girl,_Interrupted_(film)"
+83,Into the Wild,2007,exact,Into the Wild,2007,https://en.wikipedia.org/wiki/Into_the_Wild_(film)
+84,Sleepers,1996,exact,Sleepers,1996,https://en.wikipedia.org/wiki/Sleepers_(film)
+85,Dead Poets Society,1989,exact,Dead Poets Society,1989,https://en.wikipedia.org/wiki/Dead_Poets_Society
+86,Fiddler on the Roof,1971,exact,Fiddler on the Roof,1971,https://en.wikipedia.org/wiki/Fiddler_on_the_Roof_(film)
+87,The Shining,1980,exact,The Shining,1980,https://en.wikipedia.org/wiki/The_Shining_(film)
+88,Man on Fire,2004,exact,Man on Fire,2004,https://en.wikipedia.org/wiki/Man_on_Fire_(2004_film)
+89,Primal Fear,1996,exact,Primal Fear,1996,https://en.wikipedia.org/wiki/Primal_Fear_(film)
+90,Grave of the Fireflies,1988,exact,Grave of the Fireflies,1988,https://en.wikipedia.org/wiki/Grave_of_the_Fireflies
+91,Taxi Driver,1976,exact,Taxi Driver,1976,https://en.wikipedia.org/wiki/Taxi_Driver
+92,The Game,1997,exact,The Game,1997,https://en.wikipedia.org/wiki/The_Game_(1997_film)
+93,Law Abiding Citizen,2009,exact,Law Abiding Citizen,2009,https://en.wikipedia.org/wiki/Law_Abiding_Citizen
+94,Some Like It Hot,1959,exact,Some Like It Hot,1959,https://en.wikipedia.org/wiki/Some_Like_It_Hot
+95,Incendies,2010,exact,Incendies,2010,https://en.wikipedia.org/wiki/Incendies
+96,Gone with the Wind,1939,exact,Gone with the Wind,1939,https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)
+97,Monty Python's The Meaning of Life,1983,exact,Monty Python's The Meaning of Life,1983,https://en.wikipedia.org/wiki/Monty_Python%27s_The_Meaning_of_Life
+98,Room,2015,exact,Room,2015,https://en.wikipedia.org/wiki/Room_(2015_film)
+99,Black Hawk Down,2001,exact,Black Hawk Down,2001,https://en.wikipedia.org/wiki/Black_Hawk_Down_(film)
+100,Pirates of the Caribbean: The Curse of the Black Pearl,2003,exact,Pirates of the Caribbean: The Curse of the Black Pearl,2003,https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl
+101,Trainspotting,1996,exact,Trainspotting,1996,https://en.wikipedia.org/wiki/Trainspotting_(film)
+102,The Wolf of Wall Street,2013,exact,The Wolf of Wall Street,2013,https://en.wikipedia.org/wiki/The_Wolf_of_Wall_Street_(2013_film)
+103,Pink Floyd – The Wall,1982,exact,Pink Floyd – The Wall,1982,https://en.wikipedia.org/wiki/Pink_Floyd_%E2%80%93_The_Wall
+104,"Lock, Stock and Two Smoking Barrels",1998,exact,"Lock, Stock and Two Smoking Barrels",1998,"https://en.wikipedia.org/wiki/Lock,_Stock_and_Two_Smoking_Barrels"
+105,The Butterfly Effect,2004,exact,The Butterfly Effect,2004,https://en.wikipedia.org/wiki/The_Butterfly_Effect
+106,Pirates of the Caribbean: Dead Man's Chest,2006,exact,Pirates of the Caribbean: Dead Man's Chest,2006,https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_Dead_Man%27s_Chest
+107,Million Dollar Baby,2004,exact,Million Dollar Baby,2004,https://en.wikipedia.org/wiki/Million_Dollar_Baby
+108,The Reader,2008,exact,The Reader,2008,https://en.wikipedia.org/wiki/The_Reader_(2008_film)
+109,The King's Speech,2010,exact,The King's Speech,2010,https://en.wikipedia.org/wiki/The_King%27s_Speech_(film)
+110,What's Eating Gilbert Grape,1993,exact,What's Eating Gilbert Grape,1993,https://en.wikipedia.org/wiki/What%27s_Eating_Gilbert_Grape
+111,Unforgiven,1992,exact,Unforgiven,1992,https://en.wikipedia.org/wiki/Unforgiven
+112,Blow,2001,exact,Blow,2001,https://en.wikipedia.org/wiki/Blow_(film)
+113,Dallas Buyers Club,2013,exact,Dallas Buyers Club,2013,https://en.wikipedia.org/wiki/Dallas_Buyers_Club
+114,Rush,2013,exact,Rush,2013,https://en.wikipedia.org/wiki/Rush_(2013_film)
+115,American Gangster,2007,exact,American Gangster,2007,https://en.wikipedia.org/wiki/American_Gangster_(film)
+116,The Illusionist,2006,exact,The Illusionist,2006,https://en.wikipedia.org/wiki/The_Illusionist_(2006_film)
+117,Harry Potter and the Deathly Hallows: Part 2,2011,exact,Harry Potter and the Deathly Hallows: Part 2,2011,https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows:_Part_2
+118,Gone Girl,2014,exact,Gone Girl,2014,https://en.wikipedia.org/wiki/Gone_Girl_(film)
+119,The Mission,1986,exact,The Mission,1986,https://en.wikipedia.org/wiki/The_Mission_(1986_film)
+120,Casablanca,1942,exact,Casablanca,1942,https://en.wikipedia.org/wiki/Casablanca_(film)
+121,The Boondock Saints,1999,exact,The Boondock Saints,1999,https://en.wikipedia.org/wiki/The_Boondock_Saints
+122,Sherlock Holmes,2009,exact,Sherlock Holmes,2009,https://en.wikipedia.org/wiki/Sherlock_Holmes_(2009_film)
+123,Your Name,2016,exact,Your Name,2016,https://en.wikipedia.org/wiki/Your_Name
+124,Inside Out,2015,exact,Inside Out,2015,https://en.wikipedia.org/wiki/Inside_Out_(2015_film)
+125,The Grand Budapest Hotel,2014,exact,The Grand Budapest Hotel,2014,https://en.wikipedia.org/wiki/The_Grand_Budapest_Hotel
+126,Edward Scissorhands,1990,exact,Edward Scissorhands,1990,https://en.wikipedia.org/wiki/Edward_Scissorhands
+127,Changeling,2008,exact,Changeling,2008,https://en.wikipedia.org/wiki/Changeling_(film)
+128,Rocky,1976,exact,Rocky,1976,https://en.wikipedia.org/wiki/Rocky
+129,A Bronx Tale,1993,exact,A Bronx Tale,1993,https://en.wikipedia.org/wiki/A_Bronx_Tale
+130,The Dark Knight Rises,2012,exact,The Dark Knight Rises,2012,https://en.wikipedia.org/wiki/The_Dark_Knight_Rises
+131,Raiders of the Lost Ark,1981,exact,Raiders of the Lost Ark,1981,https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark
+132,The Graduate,1967,exact,The Graduate,1967,https://en.wikipedia.org/wiki/The_Graduate
+133,Pirates of the Caribbean: At World's End,2007,exact,Pirates of the Caribbean: At World's End,2007,https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_At_World%27s_End
+134,Loving Vincent,2017,exact,Loving Vincent,2017,https://en.wikipedia.org/wiki/Loving_Vincent
+135,Indiana Jones and the Last Crusade,1989,exact,Indiana Jones and the Last Crusade,1989,https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade
+136,The Curious Case of Benjamin Button,2008,exact,The Curious Case of Benjamin Button,2008,https://en.wikipedia.org/wiki/The_Curious_Case_of_Benjamin_Button_(film)
+137,Warrior,2011,exact,Warrior,2011,https://en.wikipedia.org/wiki/Warrior_(2011_film)
+138,Dances with Wolves,1990,exact,Dances with Wolves,1990,https://en.wikipedia.org/wiki/Dances_with_Wolves
+139,Harry Potter and the Prisoner of Azkaban,2004,exact,Harry Potter and the Prisoner of Azkaban,2004,https://en.wikipedia.org/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)
+140,Blade Runner,1982,exact,Blade Runner,1982,https://en.wikipedia.org/wiki/Blade_Runner
+141,Mulan,1998,exact,Mulan,1998,https://en.wikipedia.org/wiki/Mulan_(1998_film)
+142,Donnie Brasco,1997,exact,Donnie Brasco,1997,https://en.wikipedia.org/wiki/Donnie_Brasco_(film)
+143,Breakfast at Tiffany's,1961,exact,Breakfast at Tiffany's,1961,https://en.wikipedia.org/wiki/Breakfast_at_Tiffany%27s_(film)
+144,I Am Sam,2001,exact,I Am Sam,2001,https://en.wikipedia.org/wiki/I_Am_Sam
+145,Coach Carter,2005,exact,Coach Carter,2005,https://en.wikipedia.org/wiki/Coach_Carter
+146,The Girl with the Dragon Tattoo,2011,exact,The Girl with the Dragon Tattoo,2011,https://en.wikipedia.org/wiki/The_Girl_with_the_Dragon_Tattoo_(2011_film)
+147,Black Swan,2010,exact,Black Swan,2010,https://en.wikipedia.org/wiki/Black_Swan_(film)
+148,Thor: Ragnarok,2017,exact,Thor: Ragnarok,2017,https://en.wikipedia.org/wiki/Thor:_Ragnarok
+149,The Life of David Gale,2003,exact,The Life of David Gale,2003,https://en.wikipedia.org/wiki/The_Life_of_David_Gale
+150,Donnie Darko,2001,exact,Donnie Darko,2001,https://en.wikipedia.org/wiki/Donnie_Darko
+151,Rear Window,1954,exact,Rear Window,1954,https://en.wikipedia.org/wiki/Rear_Window
+152,2001: A Space Odyssey,1968,exact,2001: A Space Odyssey,1968,https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey_(film)
+153,Captain Phillips,2013,exact,Captain Phillips,2013,https://en.wikipedia.org/wiki/Captain_Phillips_(film)
+154,Chinatown,1974,exact,Chinatown,1974,https://en.wikipedia.org/wiki/Chinatown_(1974_film)
+155,Ghost in the Shell,1995,exact,Ghost in the Shell,1995,https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)
+156,Interview with the Vampire,1994,exact,Interview with the Vampire,1994,https://en.wikipedia.org/wiki/Interview_with_the_Vampire_(film)
+157,How to Train Your Dragon 2,2014,exact,How to Train Your Dragon 2,2014,https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2
+158,Ip Man,2008,exact,Ip Man,2008,https://en.wikipedia.org/wiki/Ip_Man_(film)
+159,The Blind Side,2009,exact,The Blind Side,2009,https://en.wikipedia.org/wiki/The_Blind_Side_(film)
+160,Mary and Max,2009,exact,Mary and Max,2009,https://en.wikipedia.org/wiki/Mary_and_Max
+161,The Last Samurai,2003,exact,The Last Samurai,2003,https://en.wikipedia.org/wiki/The_Last_Samurai
+162,Singin' in the Rain,1952,exact,Singin' in the Rain,1952,https://en.wikipedia.org/wiki/Singin%27_in_the_Rain
+163,A Perfect World,1993,exact,A Perfect World,1993,https://en.wikipedia.org/wiki/A_Perfect_World
+164,End of Watch,2012,exact,End of Watch,2012,https://en.wikipedia.org/wiki/End_of_Watch
+165,Empire of the Sun,1987,exact,Empire of the Sun,1987,https://en.wikipedia.org/wiki/Empire_of_the_Sun_(film)
+166,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,exact,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,https://en.wikipedia.org/wiki/Dr._Strangelove_or:_How_I_Learned_to_Stop_Worrying_and_Love_the_Bomb
+167,There Will Be Blood,2007,exact,There Will Be Blood,2007,https://en.wikipedia.org/wiki/There_Will_Be_Blood
+168,American Beauty,1999,exact,American Beauty,1999,https://en.wikipedia.org/wiki/American_Beauty_(1999_film)
+169,K-PAX,2001,exact,K-PAX,2001,https://en.wikipedia.org/wiki/K-PAX_(film)
+170,The Bourne Ultimatum,2007,exact,The Bourne Ultimatum,2007,https://en.wikipedia.org/wiki/The_Bourne_Ultimatum_(film)
+171,Taken,2008,exact,Taken,2008,https://en.wikipedia.org/wiki/Taken_(film)
+172,Big Hero 6,2014,exact,Big Hero 6,2014,https://en.wikipedia.org/wiki/Big_Hero_6_(film)
+173,The Matrix,1999,exact,The Matrix,1999,https://en.wikipedia.org/wiki/The_Matrix
+174,Mystic River,2003,exact,Mystic River,2003,https://en.wikipedia.org/wiki/Mystic_River_(film)
+175,The 9th Company,2005,exact,The 9th Company,2005,https://en.wikipedia.org/wiki/The_9th_Company
+176,Roman Holiday,1953,exact,Roman Holiday,1953,https://en.wikipedia.org/wiki/Roman_Holiday
+177,The Untouchables,1987,exact,The Untouchables,1987,https://en.wikipedia.org/wiki/The_Untouchables_(1987_film)
+178,Terminator 2: Judgment Day,1991,exact,Terminator 2: Judgment Day,1991,https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day
+179,Meet Joe Black,1998,exact,Meet Joe Black,1998,https://en.wikipedia.org/wiki/Meet_Joe_Black
+180,My Neighbor Totoro,1988,exact,My Neighbor Totoro,1988,https://en.wikipedia.org/wiki/My_Neighbor_Totoro
+181,Hannibal,2001,exact,Hannibal,2001,https://en.wikipedia.org/wiki/Hannibal_(film)
+182,The Usual Suspects,1995,exact,The Usual Suspects,1995,https://en.wikipedia.org/wiki/The_Usual_Suspects
+183,Star Wars: Episode III – Revenge of the Sith,2005,exact,Star Wars: Episode III – Revenge of the Sith,2005,https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith
+184,Iron Man,2008,exact,Iron Man,2008,https://en.wikipedia.org/wiki/Iron_Man_(2008_film)
+185,Raging Bull,1980,exact,Raging Bull,1980,https://en.wikipedia.org/wiki/Raging_Bull
+186,The Elephant Man,1980,exact,The Elephant Man,1980,https://en.wikipedia.org/wiki/The_Elephant_Man_(film)
+187,Gifted,2017,exact,Gifted,2017,https://en.wikipedia.org/wiki/Gifted_(film)
+188,Pride & Prejudice,2005,exact,Pride & Prejudice,2005,https://en.wikipedia.org/wiki/Pride_%26_Prejudice_(2005_film)
+189,Wonder,2017,exact,Wonder,2017,https://en.wikipedia.org/wiki/Wonder_(film)
+190,Ice Age,2002,exact,Ice Age,2002,https://en.wikipedia.org/wiki/Ice_Age_(2002_film)
+191,Ray,2004,exact,Ray,2004,https://en.wikipedia.org/wiki/Ray_(film)
+192,WALL-E,2008,exact,WALL-E,2008,https://en.wikipedia.org/wiki/WALL-E
+193,Tangled,2010,exact,Tangled,2010,https://en.wikipedia.org/wiki/Tangled
+194,Rosemary's Baby,1968,exact,Rosemary's Baby,1968,https://en.wikipedia.org/wiki/Rosemary%27s_Baby_(film)
+195,No Country for Old Men,2007,exact,No Country for Old Men,2007,https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)
+196,Memoirs of a Geisha,2005,exact,Memoirs of a Geisha,2005,https://en.wikipedia.org/wiki/Memoirs_of_a_Geisha_(film)
+197,Aliens,1986,exact,Aliens,1986,https://en.wikipedia.org/wiki/Aliens_(film)
+198,Cabaret,1972,exact,Cabaret,1972,https://en.wikipedia.org/wiki/Cabaret_(1972_film)
+199,Sherlock Holmes: A Game of Shadows,2011,exact,Sherlock Holmes: A Game of Shadows,2011,https://en.wikipedia.org/wiki/Sherlock_Holmes:_A_Game_of_Shadows
+200,Harry Potter and the Goblet of Fire,2005,exact,Harry Potter and the Goblet of Fire,2005,https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)
+201,Night on Earth,1991,exact,Night on Earth,1991,https://en.wikipedia.org/wiki/Night_on_Earth
+202,The Bucket List,2007,exact,The Bucket List,2007,https://en.wikipedia.org/wiki/The_Bucket_List
+203,The Hobbit: The Desolation of Smaug,2013,exact,The Hobbit: The Desolation of Smaug,2013,https://en.wikipedia.org/wiki/The_Hobbit:_The_Desolation_of_Smaug
+204,It's a Wonderful Life,1946,exact,It's a Wonderful Life,1946,https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life
+205,Desert Flower,2009,exact,Desert Flower,2009,https://en.wikipedia.org/wiki/Desert_Flower_(film)
+206,Lord of War,2005,exact,Lord of War,2005,https://en.wikipedia.org/wiki/Lord_of_War
+207,Men of Honor,2000,exact,Men of Honor,2000,https://en.wikipedia.org/wiki/Men_of_Honor
+208,The Bourne Identity,2002,exact,The Bourne Identity,2002,https://en.wikipedia.org/wiki/The_Bourne_Identity_(2002_film)
+209,Papillon,1973,exact,Papillon,1973,https://en.wikipedia.org/wiki/Papillon_(1973_film)
+210,The Fugitive,1993,exact,The Fugitive,1993,https://en.wikipedia.org/wiki/The_Fugitive_(1993_film)
+211,Hair,1979,exact,Hair,1979,https://en.wikipedia.org/wiki/Hair_(film)
+212,Billy Elliot,2000,exact,Billy Elliot,2000,https://en.wikipedia.org/wiki/Billy_Elliot
+213,The Great Dictator,1940,exact,The Great Dictator,1940,https://en.wikipedia.org/wiki/The_Great_Dictator
+214,The Hunt for Red October,1990,exact,The Hunt for Red October,1990,https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)
+215,Fracture,2007,exact,Fracture,2007,https://en.wikipedia.org/wiki/Fracture_(2007_film)
+216,Legends of the Fall,1994,exact,Legends of the Fall,1994,https://en.wikipedia.org/wiki/Legends_of_the_Fall
+217,Cast Away,2000,exact,Cast Away,2000,https://en.wikipedia.org/wiki/Cast_Away
+218,The Martian,2015,exact,The Martian,2015,https://en.wikipedia.org/wiki/The_Martian_(film)
+219,Crash,2004,exact,Crash,2004,https://en.wikipedia.org/wiki/Crash_(2004_film)
+220,Citizen Kane,1941,exact,Citizen Kane,1941,https://en.wikipedia.org/wiki/Citizen_Kane
+221,Deadpool,2016,exact,Deadpool,2016,https://en.wikipedia.org/wiki/Deadpool_(film)
+222,Batman Begins,2005,exact,Batman Begins,2005,https://en.wikipedia.org/wiki/Batman_Begins
+223,Pay It Forward,2000,exact,Pay It Forward,2000,https://en.wikipedia.org/wiki/Pay_It_Forward_(film)
+224,Finding Neverland,2004,exact,Finding Neverland,2004,https://en.wikipedia.org/wiki/Finding_Neverland_(film)
+225,Limitless,2011,exact,Limitless,2011,https://en.wikipedia.org/wiki/Limitless_(film)
+226,Red Dragon,2002,exact,Red Dragon,2002,https://en.wikipedia.org/wiki/Red_Dragon_(2002_film)
+227,Cinderella Man,2005,exact,Cinderella Man,2005,https://en.wikipedia.org/wiki/Cinderella_Man
+228,About Time,2013,exact,About Time,2013,https://en.wikipedia.org/wiki/About_Time_(2013_film)
+229,Falling Down,1993,exact,Falling Down,1993,https://en.wikipedia.org/wiki/Falling_Down
+230,Dirty Harry,1971,exact,Dirty Harry,1971,https://en.wikipedia.org/wiki/Dirty_Harry
+231,Misery,1990,exact,Misery,1990,https://en.wikipedia.org/wiki/Misery_(film)
+232,Logan,2017,exact,Logan,2017,https://en.wikipedia.org/wiki/Logan_(2017_film)
+233,Memento,2000,exact,Memento,2000,https://en.wikipedia.org/wiki/Memento_(film)
+234,The Judge,2014,exact,The Judge,2014,https://en.wikipedia.org/wiki/The_Judge_(2014_film)
+235,A Dog's Purpose,2017,exact,A Dog's Purpose,2017,https://en.wikipedia.org/wiki/A_Dog%27s_Purpose_(film)
+236,Call Me by Your Name,2017,exact,Call Me by Your Name,2017,https://en.wikipedia.org/wiki/Call_Me_by_Your_Name_(film)
+237,A Time to Kill,1996,exact,A Time to Kill,1996,https://en.wikipedia.org/wiki/A_Time_to_Kill_(film)
+238,Thelma & Louise,1991,exact,Thelma & Louise,1991,https://en.wikipedia.org/wiki/Thelma_%26_Louise
+239,Sunset Boulevard,1950,exact,Sunset Boulevard,1950,https://en.wikipedia.org/wiki/Sunset_Boulevard_(1950_film)
+240,L.A. Confidential,1997,exact,L.A. Confidential,1997,https://en.wikipedia.org/wiki/L.A._Confidential_(film)
+241,Beauty and the Beast,1991,exact,Beauty and the Beast,1991,https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)
+242,Twelve Monkeys,1995,exact,Twelve Monkeys,1995,https://en.wikipedia.org/wiki/12_Monkeys_(film)
+243,Big Fish,2003,exact,Big Fish,2003,https://en.wikipedia.org/wiki/Big_Fish
+244,Harry Potter and the Deathly Hallows: Part 1,2010,exact,Harry Potter and the Deathly Hallows: Part 1,2010,https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_1
+245,Inside Man,2006,exact,Inside Man,2006,https://en.wikipedia.org/wiki/Inside_Man
+246,21 Grams,2003,exact,21 Grams,2003,https://en.wikipedia.org/wiki/21_Grams
+247,Love Actually,2003,exact,Love Actually,2003,https://en.wikipedia.org/wiki/Love_Actually
+248,Detachment,2011,exact,Detachment,2012,https://en.wikipedia.org/wiki/Detachment_(film)
+249,Fargo,1996,exact,Fargo,1996,https://en.wikipedia.org/wiki/Fargo_(film)
+250,Annie Hall,1977,exact,Annie Hall,1977,https://en.wikipedia.org/wiki/Annie_Hall
+251,Ocean's Eleven,2001,exact,Ocean's Eleven,2001,https://en.wikipedia.org/wiki/Ocean%27s_Eleven_(2001_film)
+252,The Piano,1993,exact,The Piano,1993,https://en.wikipedia.org/wiki/The_Piano
+253,Mommy,2014,exact,Mommy,2014,https://en.wikipedia.org/wiki/Mommy_(2014_film)
+254,Corpse Bride,2005,exact,Corpse Bride,2005,https://en.wikipedia.org/wiki/Corpse_Bride
+255,Hotel Rwanda,2004,exact,Hotel Rwanda,2004,https://en.wikipedia.org/wiki/Hotel_Rwanda
+256,Die Hard,1988,exact,Die Hard,1988,https://en.wikipedia.org/wiki/Die_Hard
+257,Harry Potter and the Sorcerer's Stone,2001,exact,Harry Potter and the Sorcerer's Stone,2001,https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)
+258,Blood Diamond,2006,exact,Blood Diamond,2006,https://en.wikipedia.org/wiki/Blood_Diamond_(film)
+259,My Sister's Keeper,2009,exact,My Sister's Keeper,2009,https://en.wikipedia.org/wiki/My_Sister%27s_Keeper_(film)
+260,The Fighter,2010,exact,The Fighter,2010,https://en.wikipedia.org/wiki/The_Fighter
+261,Lion,2016,exact,Lion,2016,https://en.wikipedia.org/wiki/Lion_(2016_film)
+262,Spirit: Stallion of the Cimarron,2002,exact,Spirit: Stallion of the Cimarron,2002,https://en.wikipedia.org/wiki/Spirit:_Stallion_of_the_Cimarron
+263,Harry Potter and the Half-Blood Prince,2009,exact,Harry Potter and the Half-Blood Prince,2009,https://en.wikipedia.org/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)
+264,I Am Legend,2007,exact,I Am Legend,2007,https://en.wikipedia.org/wiki/I_Am_Legend_(film)
+265,300,2006,exact,300,2007,https://en.wikipedia.org/wiki/300_(film)
+266,The Bourne Supremacy,2004,exact,The Bourne Supremacy,2004,https://en.wikipedia.org/wiki/The_Bourne_Supremacy_(film)
+267,The Theory of Everything,2014,exact,The Theory of Everything,2014,https://en.wikipedia.org/wiki/The_Theory_of_Everything_(2014_film)
+268,Up,2009,exact,Up,2009,https://en.wikipedia.org/wiki/Up_(2009_film)
+269,Mulholland Drive,2001,exact,Mulholland Drive,2001,https://en.wikipedia.org/wiki/Mulholland_Drive_(film)
+270,Dangerous Liaisons,1988,exact,Dangerous Liaisons,1988,https://en.wikipedia.org/wiki/Dangerous_Liaisons
+271,Blade Runner 2049,2017,exact,Blade Runner 2049,2017,https://en.wikipedia.org/wiki/Blade_Runner_2049
+272,Training Day,2001,exact,Training Day,2001,https://en.wikipedia.org/wiki/Training_Day
+273,Frozen,2013,exact,Frozen,2013,https://en.wikipedia.org/wiki/Frozen_(2013_film)
+274,August Rush,2007,exact,August Rush,2007,https://en.wikipedia.org/wiki/August_Rush
+275,Lethal Weapon,1987,exact,Lethal Weapon,1987,https://en.wikipedia.org/wiki/Lethal_Weapon
+276,Guardians of the Galaxy Vol. 2,2017,exact,Guardians of the Galaxy Vol. 2,2017,https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2
+277,Madagascar,2005,exact,Madagascar,2005,https://en.wikipedia.org/wiki/Madagascar_(2005_film)
+278,Green Street,2005,exact,Green Street,2005,https://en.wikipedia.org/wiki/Green_Street_(film)
+279,The Last of the Mohicans,1992,exact,The Last of the Mohicans,1992,https://en.wikipedia.org/wiki/The_Last_of_the_Mohicans_(1992_film)
+280,The Perks of Being a Wallflower,2012,exact,The Perks of Being a Wallflower,2012,https://en.wikipedia.org/wiki/The_Perks_of_Being_a_Wallflower_(film)
+281,Back to the Future,1985,exact,Back to the Future,1985,https://en.wikipedia.org/wiki/Back_to_the_Future
+282,"Monsters, Inc.",2001,exact,"Monsters, Inc.",2001,"https://en.wikipedia.org/wiki/Monsters,_Inc."
+283,Breaking the Waves,1996,exact,Breaking the Waves,1996,https://en.wikipedia.org/wiki/Breaking_the_Waves
+284,Sweeney Todd: The Demon Barber of Fleet Street,2007,exact,Sweeney Todd: The Demon Barber of Fleet Street,2007,https://en.wikipedia.org/wiki/Sweeney_Todd:_The_Demon_Barber_of_Fleet_Street_(2007_film)
+285,Persepolis,2007,exact,Persepolis,2007,https://en.wikipedia.org/wiki/Persepolis_(film)
+286,Casino Royale,2006,exact,Casino Royale,2006,https://en.wikipedia.org/wiki/Casino_Royale_(2006_film)
+287,The Patriot,2000,exact,The Patriot,2000,https://en.wikipedia.org/wiki/The_Patriot_(2000_film)
+288,Hercules,1997,exact,Hercules,1997,https://en.wikipedia.org/wiki/Hercules_(1997_film)
+289,Lady and the Tramp,1955,exact,Lady and the Tramp,1955,https://en.wikipedia.org/wiki/Lady_and_the_Tramp
+290,Natural Born Killers,1994,exact,Natural Born Killers,1994,https://en.wikipedia.org/wiki/Natural_Born_Killers
+291,What Dreams May Come,1998,exact,What Dreams May Come,1998,https://en.wikipedia.org/wiki/What_Dreams_May_Come_(film)
+292,The Nightmare Before Christmas,1993,exact,The Nightmare Before Christmas,1993,https://en.wikipedia.org/wiki/The_Nightmare_Before_Christmas
+293,Shrek 2,2004,exact,Shrek 2,2004,https://en.wikipedia.org/wiki/Shrek_2
+294,Witness for the Prosecution,1957,exact,Witness for the Prosecution,1957,https://en.wikipedia.org/wiki/Witness_for_the_Prosecution_(1957_film)
+295,Indiana Jones and the Temple of Doom,1984,exact,Indiana Jones and the Temple of Doom,1984,https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Temple_of_Doom
+296,Enter the Dragon,1973,exact,Enter the Dragon,1973,https://en.wikipedia.org/wiki/Enter_the_Dragon
+297,Murder in the First,1995,exact,Murder in the First,1995,https://en.wikipedia.org/wiki/Murder_in_the_First_(film)
+298,The Avengers,2012,exact,The Avengers,2012,https://en.wikipedia.org/wiki/The_Avengers_(2012_film)
+299,Lucky Number Slevin,2006,exact,Lucky Number Slevin,2006,https://en.wikipedia.org/wiki/Lucky_Number_Slevin
+300,Back to the Future Part II,1989,exact,Back to the Future Part II,1989,https://en.wikipedia.org/wiki/Back_to_the_Future_Part_II
+301,The Thin Red Line,1998,exact,The Thin Red Line,1998,https://en.wikipedia.org/wiki/The_Thin_Red_Line_(1998_film)
+302,The Return,2003,exact,The Return,2003,https://en.wikipedia.org/wiki/The_Return_(2003_film)
+303,Enemy of the State,1998,exact,Enemy of the State,1998,https://en.wikipedia.org/wiki/Enemy_of_the_State_(film)
+304,Treasure Planet,2002,exact,Treasure Planet,2002,https://en.wikipedia.org/wiki/Treasure_Planet
+305,The Truman Show,1998,exact,The Truman Show,1998,https://en.wikipedia.org/wiki/The_Truman_Show
+306,Before Sunrise,1995,exact,Before Sunrise,1995,https://en.wikipedia.org/wiki/Before_Sunrise
+307,The Color Purple,1985,exact,The Color Purple,1985,https://en.wikipedia.org/wiki/The_Color_Purple_(film)
+308,Fear and Loathing in Las Vegas,1998,exact,Fear and Loathing in Las Vegas,1998,https://en.wikipedia.org/wiki/Fear_and_Loathing_in_Las_Vegas_(film)
+309,12 Years a Slave,2013,exact,12 Years a Slave,2013,https://en.wikipedia.org/wiki/12_Years_a_Slave_(film)
+310,Harry Potter and the Order of the Phoenix,2007,exact,Harry Potter and the Order of the Phoenix,2007,https://en.wikipedia.org/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film)
+311,Bram Stoker's Dracula,1992,exact,Bram Stoker's Dracula,1992,https://en.wikipedia.org/wiki/Bram_Stoker%27s_Dracula
+312,The World's Fastest Indian,2005,exact,The World's Fastest Indian,2005,https://en.wikipedia.org/wiki/The_World%27s_Fastest_Indian
+313,Guardians of the Galaxy,2014,exact,Guardians of the Galaxy,2014,https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)
+314,To Kill a Mockingbird,1962,exact,To Kill a Mockingbird,1962,https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird_(film)
+315,The Thing,1982,exact,The Thing,1982,https://en.wikipedia.org/wiki/The_Thing_(1982_film)
+316,The Exorcist,1973,exact,The Exorcist,1973,https://en.wikipedia.org/wiki/The_Exorcist_(film)
+317,The Fast and the Furious,2001,exact,The Fast and the Furious,2001,https://en.wikipedia.org/wiki/The_Fast_and_the_Furious_(2001_film)
+318,Dirty Dancing,1987,exact,Dirty Dancing,1987,https://en.wikipedia.org/wiki/Dirty_Dancing
+319,Erin Brockovich,2000,exact,Erin Brockovich,2000,https://en.wikipedia.org/wiki/Erin_Brockovich_(film)
+320,The Straight Story,1999,exact,The Straight Story,1999,https://en.wikipedia.org/wiki/The_Straight_Story
+321,In the Mood for Love,2000,exact,In the Mood for Love,2000,https://en.wikipedia.org/wiki/In_the_Mood_for_Love
+322,Atonement,2007,exact,Atonement,2007,https://en.wikipedia.org/wiki/Atonement_(film)
+323,A Walk to Remember,2002,exact,A Walk to Remember,2002,https://en.wikipedia.org/wiki/A_Walk_to_Remember
+324,The Phantom of the Opera,2004,exact,The Phantom of the Opera,2004,https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(2004_film)
+325,The Passion of the Christ,2004,exact,The Passion of the Christ,2004,https://en.wikipedia.org/wiki/The_Passion_of_the_Christ
+326,We Were Soldiers,2002,exact,We Were Soldiers,2002,https://en.wikipedia.org/wiki/We_Were_Soldiers
+327,Toy Story,1995,exact,Toy Story,1995,https://en.wikipedia.org/wiki/Toy_Story
+328,One Day,2011,exact,One Day,2011,https://en.wikipedia.org/wiki/One_Day_(2011_film)
+329,City of Angels,1998,exact,City of Angels,1998,https://en.wikipedia.org/wiki/City_of_Angels_(film)
+330,V for Vendetta,2005,exact,V for Vendetta,2006,https://en.wikipedia.org/wiki/V_for_Vendetta_(film)
+331,Kill Bill: Volume 2,2004,exact,Kill Bill Volume 2,2004,https://en.wikipedia.org/wiki/Kill_Bill#Volume_2
+332,The Bridges of Madison County,1995,exact,The Bridges of Madison County,1995,https://en.wikipedia.org/wiki/The_Bridges_of_Madison_County_(film)
+333,As Good as It Gets,1997,exact,As Good as It Gets,1997,https://en.wikipedia.org/wiki/As_Good_as_It_Gets
+334,Ratatouille,2007,exact,Ratatouille,2007,https://en.wikipedia.org/wiki/Ratatouille_(film)
+335,Anastasia,1997,exact,Anastasia,1997,https://en.wikipedia.org/wiki/Anastasia_(1997_film)
+336,Felon,2008,exact,Felon,2008,https://en.wikipedia.org/wiki/Felon_(film)
+337,Control,2007,exact,Control,2007,https://en.wikipedia.org/wiki/Control_(2007_film)
+338,Fantastic Mr. Fox,2009,exact,Fantastic Mr. Fox,2009,https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)
+339,The Magnificent Seven,1960,exact,The Magnificent Seven,1960,https://en.wikipedia.org/wiki/The_Magnificent_Seven
+340,Chocolat,2000,exact,Chocolat,2000,https://en.wikipedia.org/wiki/Chocolat_(2000_film)
+341,Pocahontas,1995,exact,Pocahontas,1995,https://en.wikipedia.org/wiki/Pocahontas_(1995_film)
+342,Captain America: Civil War,2016,exact,Captain America: Civil War,2016,https://en.wikipedia.org/wiki/Captain_America:_Civil_War
+343,Sin City,2005,exact,Sin City,2005,https://en.wikipedia.org/wiki/Sin_City_(film)
+344,Avatar,2009,exact,Avatar,2009,https://en.wikipedia.org/wiki/Avatar_(2009_film)
+345,Brothers,2009,exact,Brothers,2009,https://en.wikipedia.org/wiki/Brothers_(2009_film)
+346,Her,2013,exact,Her,2013,https://en.wikipedia.org/wiki/Her_(film)
