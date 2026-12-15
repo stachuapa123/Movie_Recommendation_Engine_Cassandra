@@ -1,0 +1,65 @@
+services:
+  # ---------------------------------------------------------------
+  # Apache Cassandra 5.0 (vector type + SAI available out of the box)
+  # No keyspace / tables are created here on purpose.
+  # ---------------------------------------------------------------
+  cassandra:
+    image: cassandra:5.0
+    container_name: cassandra
+    ports:
+      - "9042:9042"
+    environment:
+      CASSANDRA_CLUSTER_NAME: movies-cluster
+      CASSANDRA_DC: dc1
+      CASSANDRA_RACK: rack1
+      CASSANDRA_ENDPOINT_SNITCH: GossipingPropertyFileSnitch
+      # Both must be set together. Lower them if your machine is small.
+      MAX_HEAP_SIZE: ${CASSANDRA_HEAP:-2G}
+      HEAP_NEWSIZE: ${CASSANDRA_HEAP_NEW:-400M}
+    volumes:
+      - cassandra_data:/var/lib/cassandra
+    healthcheck:
+      test: ["CMD-SHELL", "cqlsh -e 'SELECT release_version FROM system.local' || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 60s
+
+  # ---------------------------------------------------------------
+  # Python: download Kaggle dataset + embed with a Hugging Face model
+  # ---------------------------------------------------------------
+  embedder:
+    build:
+      context: ./python
+      args:
+        TORCH_INDEX: ${TORCH_INDEX:-https://download.pytorch.org/whl/cpu}
+    container_name: movie-embedder
+    environment:
+      # Kaggle API (optional for public datasets, needed if anonymous download fails)
+      KAGGLE_USERNAME: ${KAGGLE_USERNAME:-}
+      KAGGLE_KEY: ${KAGGLE_KEY:-}
+      # Hugging Face (optional, only for gated models / higher rate limits)
+      HF_TOKEN: ${HF_TOKEN:-}
+      # Embedding settings
+      MODEL_NAME: ${MODEL_NAME:-BAAI/bge-small-en-v1.5}
+      EMBED_MODE: ${EMBED_MODE:-combined}           # combined | separate | both
+      LONG_TEXT_POLICY: ${LONG_TEXT_POLICY:-truncate} # truncate | chunk | skip
+      MAX_TOKENS: ${MAX_TOKENS:-512}
+      MOVIE_LIST: /data/movie_list.csv
+      USE_MOVIE_LIST: ${USE_MOVIE_LIST:-true}       # false = embed the whole dataset
+      BATCH_SIZE: ${BATCH_SIZE:-32}
+      LIMIT: ${LIMIT:-0}                            # 0 = all movies; e.g. 20 for a quick test
+      DEVICE: ${DEVICE:-}                   # empty = auto (cuda if available, else cpu)
+      TRUST_REMOTE_CODE: ${TRUST_REMOTE_CODE:-false}
+      # Used only by check_cassandra.py
+      CASSANDRA_HOST: cassandra
+      CASSANDRA_PORT: "9042"
+    volumes:
+      - ./data:/data
+      - ./python/src:/app/src
+      - hf_cache:/root/.cache/huggingface
+    command: ["python", "-m", "src.pipeline"]
+
+volumes:
+  cassandra_data:
+  hf_cache:

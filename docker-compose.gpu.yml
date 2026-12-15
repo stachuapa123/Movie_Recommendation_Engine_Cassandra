@@ -1,0 +1,16 @@
+# Optional override for an NVIDIA GPU (Linux / WSL2 with nvidia-container-toolkit).
+# Usage:
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml build embedder
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml run --rm embedder
+services:
+  embedder:
+    build:
+      args:
+        TORCH_INDEX: https://download.pytorch.org/whl/cu126
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
