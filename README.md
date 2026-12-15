@@ -5,11 +5,11 @@ Docker environment that:
 1. runs **Apache Cassandra 5.0** (empty: no keyspace, no tables),
 2. downloads the Kaggle dataset **jrobischon/wikipedia-movie-plots**,
 3. keeps only the **346 films from `data/movie_list.csv`**,
-4. embeds each film with **`BAAI/bge-small-en-v1.5`** (BERT-style, 33M parameters, 384 dims, 512 tokens)
-   using this sentence:
+4. embeds each film with **`nomic-ai/nomic-embed-text-v1.5`** (137M parameters, 768 dims, 2048-token context)
+   using this sentence (prefixed with `search_document: `, as the model requires):
 
    ```
-   The title of the movie is '<title>', The movie's genre is '<genre>', Here is the movie's plot: '<plot>'
+   The title of the movie is '<title>', The movie's genre is '<genre>', The movie is directed by '<director>', Here is the movie's plot: '<plot>'
    ```
 
 5. saves the result to `data/output/movies_embedded.csv`, ready to load into Cassandra.
@@ -40,7 +40,7 @@ cp .env.example .env        # optional; add KAGGLE_USERNAME / KAGGLE_KEY if the 
 docker compose up -d cassandra      # wait until `docker compose ps` shows "healthy"
 docker compose build embedder
 docker compose run --rm -e LIMIT=20 embedder   # quick test on 20 films
-docker compose run --rm embedder               # all 346 films (about 1-2 min on CPU)
+docker compose run --rm embedder               # all 346 films (several minutes on CPU)
 
 docker compose run --rm embedder python -m src.check_cassandra   # creates nothing
 docker exec -it cassandra cqlsh
@@ -69,16 +69,20 @@ Tested against the real dataset: **346 / 346 matched, none by guessing**.
 Check every decision in `data/output/match_report.csv`. To add or fix a film, edit
 `movie_list.csv` (`aliases` takes several names separated by `;`).
 
-## Long plots (512-token limit)
+## Long plots (2048-token limit)
 
-Most Wikipedia plots are long: for these 346 films, the median sentence is about
-900 tokens and only 15 fit in 512. `LONG_TEXT_POLICY` decides what happens:
+Wikipedia plots are long: for these 346 films the median sentence is about 900 tokens
+and the longest is about 2070. With `MAX_TOKENS=2048` almost every film fits whole;
+only the one or two longest lose a few final words. `LONG_TEXT_POLICY` decides what
+happens to texts over the limit:
 
 | value | result |
 |---|---|
-| `truncate` (default) | all 346 films; the model reads the first 512 tokens (title, genre and roughly the first half of the plot) |
-| `chunk` | all 346 films; the plot is split into ≤512-token pieces, each piece is embedded with the same sentence pattern, and the vectors are averaged (756 pieces) |
-| `skip` | only the 15 films that fit; the rest are listed in `skipped_too_long.csv` |
+| `truncate` (default) | all films; the model reads the first `MAX_TOKENS` tokens |
+| `chunk` | all films; a plot over the limit is split into pieces, each piece is embedded with the same sentence pattern, and the vectors are averaged |
+| `skip` | only the films that fit; the rest are listed in `skipped_too_long.csv` |
+
+Long inputs use a lot of memory on CPU, which is why `BATCH_SIZE` defaults to 8.
 
 ## Output
 
@@ -89,12 +93,12 @@ Most Wikipedia plots are long: for these 346 films, the median sentence is about
   `wiki_page`, `plot`, `rank`, `tokens`, `chunks`, `embedding`.
   Each vector is one field written as a CQL list literal: `"[0.03163594, 0.02273964, ...]"`
   (exact float32 values). An empty field means no vector (`null`).
-- `embedding_info.json`: model, dimension (`vector<float, 384>`), query prefix
+- `embedding_info.json`: model, dimension (`vector<float, 768>`), query prefix
 - `match_report.csv`, `skipped_too_long.csv`
 
 Vectors are normalized, so use `similarity_function: COSINE` in Cassandra.
-When you embed a **search query** with bge, add the prefix stored in
-`embedding_info.json` (`Represent this sentence for searching relevant passages: `).
+When you embed a **search query** with nomic, add the prefix stored in
+`embedding_info.json` (`search_query: `); documents were embedded with `search_document: `.
 
 `EMBED_MODE=separate` adds separate `title_embedding`, `genre_embedding` and `plot_embedding`
 columns (`both` = all of them). Films with unknown genre get a `null` genre vector.
@@ -104,15 +108,17 @@ Reading it back in Python:
 ```python
 import json, pandas as pd
 df = pd.read_csv("data/output/movies_embedded.csv")
-df["embedding"] = df["embedding"].map(json.loads)   # str -> list of 384 floats
+df["embedding"] = df["embedding"].map(json.loads)   # str -> list of 768 floats
 ```
 
 ## Other settings (`.env`)
 
 | setting | default | meaning |
 |---|---|---|
-| `MODEL_NAME` | `BAAI/bge-small-en-v1.5` | any sentence-transformers model from Hugging Face |
-| `MAX_TOKENS` | `512` | model input limit |
+| `MODEL_NAME` | `nomic-ai/nomic-embed-text-v1.5` | any sentence-transformers model from Hugging Face |
+| `MAX_TOKENS` | `2048` | model input limit (prefix included) |
+| `BATCH_SIZE` | `8` | texts per batch; lower it if you run out of memory |
+| `TRUST_REMOTE_CODE` | `true` | run the model's own code from Hugging Face (always on for nomic) |
 | `USE_MOVIE_LIST` | `true` | `false` = embed the whole dataset (~34k films) |
 | `LIMIT` | `0` | embed only the first N films (testing) |
 

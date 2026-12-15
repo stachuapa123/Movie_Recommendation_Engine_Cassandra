@@ -1,11 +1,13 @@
-"""Embed the movies from data/movie_list.csv (title, genre and plot).
+"""Embed the movies from data/movie_list.csv (title, genre, director and plot).
 
 Text pattern (EMBED_MODE=combined):
-  The title of the movie is '<title>', The movie's genre is '<genre>', Here is the movie's plot: '<plot>'
+  The title of the movie is '<title>', The movie's genre is '<genre>', The movie is directed by '<director>',
+  Here is the movie's plot: '<plot>'
 
-Texts longer than the model limit (MAX_TOKENS, default 512) are handled by LONG_TEXT_POLICY:
-  truncate  (default) the model cuts the text at 512 tokens
-  chunk     split the plot into <=512-token pieces (same sentence pattern), embed each, average them
+Texts longer than the model limit (MAX_TOKENS, default 2048 = nomic-embed-text-v1.5 native context;
+the document prefix is counted too) are handled by LONG_TEXT_POLICY:
+  truncate  (default) the model cuts the text at MAX_TOKENS
+  chunk     split the plot into <=MAX_TOKENS pieces (same sentence pattern), embed each, average them
   skip      ignore the movie (listed in data/output/skipped_too_long.csv)
 
 Output (in /data/output):
@@ -27,15 +29,17 @@ import pandas as pd
 RAW_CSV = Path(os.getenv("RAW_DIR", "/data/raw")) / "wiki_movie_plots_deduped.csv"
 OUT_DIR = Path(os.getenv("OUT_DIR", "/data/output"))
 
-MODEL_NAME = os.getenv("MODEL_NAME", "BAAI/bge-small-en-v1.5")
+MODEL_NAME = os.getenv("MODEL_NAME", "nomic-ai/nomic-embed-text-v1.5")
 EMBED_MODE = os.getenv("EMBED_MODE", "combined").strip().lower()
 LONG_TEXT_POLICY = os.getenv("LONG_TEXT_POLICY", "truncate").strip().lower()
-MAX_TOKENS = int(os.getenv("MAX_TOKENS", "512"))
+MAX_TOKENS = int(os.getenv("MAX_TOKENS", "2048"))
 USE_MOVIE_LIST = os.getenv("USE_MOVIE_LIST", "true").lower() in {"1", "true", "yes"}
-BATCH_SIZE = int(os.getenv("BATCH_SIZE", "32"))
+BATCH_SIZE = int(os.getenv("BATCH_SIZE", "8"))
 LIMIT = int(os.getenv("LIMIT", "0") or 0)
 DEVICE = os.getenv("DEVICE") or None
-TRUST_REMOTE_CODE = os.getenv("TRUST_REMOTE_CODE", "false").lower() in {"1", "true", "yes"}
+# nomic-embed models ship their own model code on Hugging Face, so they always need it
+TRUST_REMOTE_CODE = (os.getenv("TRUST_REMOTE_CODE", "false").lower() in {"1", "true", "yes"}
+                     or "nomic-embed" in MODEL_NAME.lower())
 
 SEPARATE_FIELDS = ["title", "genre", "plot"]
 COLUMN_MAP = {
@@ -117,19 +121,21 @@ def load_movies() -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- texts
-def text_parts(title: str, genre: str) -> tuple[str, str]:
+def text_parts(title: str, genre: str, director: str) -> tuple[str, str]:
     """The sentence pattern = header + plot + footer."""
     header = (f"The title of the movie is '{title}', The movie's genre is '{genre or 'unknown'}', "
+              f"The movie is directed by '{director or 'unknown'}', "
               f"Here is the movie's plot: '")
     return header, "'"
 
 
 class TokenCounter:
-    def __init__(self, tokenizer):
+    def __init__(self, tokenizer, prefix: str = ""):
         self.tok = tokenizer
+        self.prefix = prefix  # document prefix (e.g. 'search_document: ') is part of the model input
 
-    def full(self, text: str) -> int:  # with [CLS]/[SEP], as the model sees it
-        return len(self.tok(text, add_special_tokens=True, truncation=False)["input_ids"])
+    def full(self, text: str) -> int:  # with prefix and [CLS]/[SEP], as the model sees it
+        return len(self.tok(self.prefix + text, add_special_tokens=True, truncation=False)["input_ids"])
 
     def bare(self, text: str) -> int:
         return len(self.tok(text, add_special_tokens=False, truncation=False)["input_ids"])
@@ -187,7 +193,7 @@ def build_jobs(df: pd.DataFrame, tc: TokenCounter) -> tuple[pd.DataFrame, dict, 
 
     keep, skipped, n_tokens = [], [], []
     for i, r in df.iterrows():
-        header, footer = text_parts(r["title"], r["genre"])
+        header, footer = text_parts(r["title"], r["genre"], r["director"])
         n = tc.full(header + r["plot"] + footer)
         too_long = n > MAX_TOKENS or (EMBED_MODE != "combined" and tc.full(r["plot"]) > MAX_TOKENS)
 
@@ -274,7 +280,7 @@ def run() -> Path:
     print(f"[embed] model={MODEL_NAME} dim={dim} max_tokens={model.max_seq_length} "
           f"mode={EMBED_MODE} long_text_policy={LONG_TEXT_POLICY} device={model.device}")
 
-    kept, columns, skipped = build_jobs(df, TokenCounter(model.tokenizer))
+    kept, columns, skipped = build_jobs(df, TokenCounter(model.tokenizer, doc_prefix))
     skipped.to_csv(OUT_DIR / "skipped_too_long.csv", index=False)
     print(f"[embed] {len(kept)} movies to embed, {len(skipped)} skipped as longer than {MAX_TOKENS} tokens")
     if LONG_TEXT_POLICY == "chunk":
@@ -304,8 +310,8 @@ def run() -> Path:
         "suggested_similarity_function": "COSINE",
         "document_prefix": doc_prefix,
         "query_prefix": query_prefix,
-        "text_pattern": "The title of the movie is '<title>', The movie's genre is '<genre>', "
-                        "Here is the movie's plot: '<plot>'",
+        "text_pattern": "The title of the movie is '<title>', The movie's genre is <genre>, "
+                        "The movie is directed by <director>, Here is the movie's plot: '<plot>'",
     }
     (OUT_DIR / "embedding_info.json").write_text(json.dumps(info, indent=2))
     print(f"[embed] Done in {time.time() - start:.0f}s -> {out_file}")
