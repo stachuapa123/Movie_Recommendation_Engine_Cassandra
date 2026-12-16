@@ -27,10 +27,73 @@ Docker environment that:
     └── src/
         ├── download_dataset.py # Kaggle -> data/raw/wiki_movie_plots_deduped.csv
         ├── select_movies.py    # match the list to the dataset (title + year)
-        ├── embed.py            # build the sentences, embed, save CSV
+        ├── embed.py            # build the sentences, 
+        ├── load_cassandra.py  # load movie CSV rows into Cassandra
+        └── search_movies.py   # embed a user query and search Cassandra
+        embed, save CSV
         ├── pipeline.py         # download + embed
         └── check_cassandra.py  # read-only connection test
 ```
+## How to run
+## Load embeddings into Cassandra and search
+
+
+```powershell
+docker compose build embedder
+docker compose run --rm -e TRUST_REMOTE_CODE=true embedder python -m src.pipeline
+docker compose up -d cassandra
+docker compose ps
+```
+Wait until Cassandra is healthy, then open its CQL shell:
+Open the Cassandra shell:
+
+```powershell
+docker exec -it cassandra cqlsh
+```
+
+Create the keyspace, table, and SAI vector index. The vector dimension must match
+`dimension` in `data/output/embedding_info.json` (768 for the current model):
+
+```sql
+CREATE KEYSPACE IF NOT EXISTS movie_search
+WITH replication = {'class': 'SimpleStrategy', 'replication_factor': 1};
+
+CREATE TABLE IF NOT EXISTS movie_search.movies (
+    movie_id uuid PRIMARY KEY,
+    title text,
+    release_year int,
+    director text,
+    cast_members text,
+    genre text,
+    origin text,
+    wiki_page text,
+    plot text,
+    rank int,
+    embedding vector<float, 768>
+);
+
+CREATE CUSTOM INDEX IF NOT EXISTS movies_embedding_idx
+ON movie_search.movies (embedding)
+USING 'StorageAttachedIndex';
+```
+
+Exit `cqlsh` with `exit`, then load the movie rows:
+
+```powershell
+docker compose run --rm embedder python -m src.load_cassandra
+```
+
+Search for similar movies:
+
+```powershell
+docker compose run --rm -e TRUST_REMOTE_CODE=true embedder python -m src.search_movies "a hopeful prison drama about friendship"
+```
+To stop
+```powershell
+docker compose down
+```
+The Cassandra table and index, and the movie rows, are set up once per local
+Cassandra database. Search can then be run whenever needed.
 
 ## Quick start
 
