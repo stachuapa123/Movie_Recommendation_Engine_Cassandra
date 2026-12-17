@@ -96,6 +96,7 @@ Search for the 3 most similar movies:
 
 ```powershell
 docker compose run --rm -e TRUST_REMOTE_CODE=true embedder python -m src.search_movies "a hopeful prison drama about friendship"
+docker compose run --rm -e TRUST_REMOTE_CODE=true embedder python -m src.search_movies "a science fiction movie about artificial intelligence becoming self-aware"
 ```
 
 Each result starts with its `similarity_cosine()` score. Cassandra scales it to 0-1,
