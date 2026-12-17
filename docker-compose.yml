@@ -6,6 +6,14 @@ services:
   cassandra:
     image: cassandra:5.0
     container_name: cassandra
+    # With the default 32 concurrent writes, replaying the commit log into the
+    # vector index can crash Cassandra on restart ("outstanding pooled objects").
+    entrypoint:
+      - bash
+      - -c
+      - >-
+        sed -i 's/^concurrent_writes:.*/concurrent_writes: 2/' /etc/cassandra/cassandra.yaml
+        && exec docker-entrypoint.sh cassandra -f
     ports:
       - "9042:9042"
     environment:
