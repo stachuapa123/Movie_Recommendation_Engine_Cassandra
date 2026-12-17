@@ -27,10 +27,10 @@ Docker environment that:
     └── src/
         ├── download_dataset.py # Kaggle -> data/raw/wiki_movie_plots_deduped.csv
         ├── select_movies.py    # match the list to the dataset (title + year)
-        ├── embed.py            # build the sentences, 
-        ├── load_cassandra.py  # load movie CSV rows into Cassandra
-        └── search_movies.py   # embed a user query and search Cassandra
-        embed, save CSV
+        ├── embed.py            # build the sentences, embed, save CSV
+        ├── load_cassandra.py   # load movie CSV rows into Cassandra
+        ├── search_movies.py    # embed a user query and search Cassandra
+        ├── demo_limits.py      # show the limits of vector search
         ├── pipeline.py         # download + embed
         └── check_cassandra.py  # read-only connection test
 ```
@@ -40,12 +40,14 @@ Docker environment that:
 
 ```powershell
 docker compose build embedder
-docker compose run --rm -e TRUST_REMOTE_CODE=true embedder python -m src.pipeline
 docker compose up -d cassandra
 docker compose ps
 ```
-Wait until Cassandra is healthy, then open its CQL shell:
-Open the Cassandra shell:
+
+The embeddings are already in `data/output/movies_embedded.csv`, so there is no need
+to run `src.pipeline` (it recalculates them, which takes several minutes on a CPU).
+
+Wait until `docker compose ps` shows `healthy`, then open the Cassandra shell:
 
 ```powershell
 docker exec -it cassandra cqlsh
@@ -74,7 +76,8 @@ CREATE TABLE IF NOT EXISTS movie_search.movies (
 
 CREATE CUSTOM INDEX IF NOT EXISTS movies_embedding_idx
 ON movie_search.movies (embedding)
-USING 'StorageAttachedIndex';
+USING 'StorageAttachedIndex'
+WITH OPTIONS = {'similarity_function': 'COSINE'};
 ```
 
 Exit `cqlsh` with `exit`, then load the movie rows:
@@ -83,12 +86,39 @@ Exit `cqlsh` with `exit`, then load the movie rows:
 docker compose run --rm embedder python -m src.load_cassandra
 ```
 
-Search for similar movies:
+Save the rows from memory to disk, so Cassandra does not have to replay them on restart:
+
+```powershell
+docker exec cassandra nodetool flush movie_search
+```
+
+Search for the 3 most similar movies:
 
 ```powershell
 docker compose run --rm -e TRUST_REMOTE_CODE=true embedder python -m src.search_movies "a hopeful prison drama about friendship"
 ```
-To stop
+
+Each result starts with its `similarity_cosine()` score. Cassandra scales it to 0-1,
+where 1 means the same direction. Compare scores with each other: they are not
+percentages, and even a nonsense query returns its 3 nearest movies.
+
+### Limits of vector search
+
+```powershell
+docker compose run --rm embedder python -m src.demo_limits
+```
+
+This runs one valid search and three that Cassandra rejects:
+
+- **Wrong dimension**: the column is `vector<float, 768>`, so a vector with 384 numbers
+  is refused.
+- **Missing `LIMIT`**: `ANN OF` can rank every row by similarity, so Cassandra must know
+  how many results to look for. The index search uses this number to decide when to
+  stop, and the coordinator merges the best results from all nodes in memory.
+- **`LIMIT` above 1000**: 1000 is the maximum for `ANN OF`.
+
+### Stop
+
 ```powershell
 docker compose down
 ```

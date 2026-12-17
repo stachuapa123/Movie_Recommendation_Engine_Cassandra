@@ -61,24 +61,26 @@ def main():
     try:
         session = cluster.connect(KEYSPACE)
 
-        # Ask Cassandra for the five nearest movie vectors.
+        # ANN OF finds the three nearest movies; similarity_cosine shows the score.
         cql = f"""
-            SELECT title, release_year, genre
+            SELECT title, release_year, genre,
+                   similarity_cosine(embedding, ?) AS score
             FROM {TABLE}
             ORDER BY embedding ANN OF ?
-            LIMIT 5
+            LIMIT 3
         """
         statement = session.prepare(cql)
 
-        # Bind the vector as a Cassandra vector value, then run the search.
+        # The vector is bound twice: once for the score, once for ANN OF.
+        vector = query_vector.tolist()
         rows = session.execute(
             statement,
-            [query_vector.tolist()],
+            [vector, vector],
         )
 
         print(f"Search: {user_text!r}\n")
         for row in rows:
-            print(f"{row.title} ({row.release_year}) — {row.genre}")
+            print(f"{row.score:.4f} | {row.title} ({row.release_year}) — {row.genre}")
 
     finally:
         # Close the connection even if the query or printing fails.
